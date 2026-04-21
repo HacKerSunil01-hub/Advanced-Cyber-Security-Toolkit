@@ -1,0 +1,5 @@
+=== Cyber Security Toolkit Report ===
+Generated on: 2026-04-09 15:54:34
+
+[⚠️] Possible SQL Injection → Payload: '
+[⚠️] Possible SQL Injection → Payload: ' OR '1'='1

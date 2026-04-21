@@ -1,0 +1,197 @@
+2026-04-07 15:46:00,817 - INFO - Text encrypted successfully
+2026-04-07 15:46:03,359 - INFO - Decryption failed: invalid input
+2026-04-07 15:46:06,076 - INFO - Text encrypted successfully
+2026-04-07 15:46:14,111 - INFO - Text encrypted successfully
+2026-04-07 15:46:32,387 - INFO - Text encrypted successfully
+2026-04-07 15:46:38,240 - INFO - Text decrypted successfully
+2026-04-07 16:25:22,122 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/main.py
+2026-04-07 16:26:25,873 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/requirements.txt
+2026-04-08 02:30:54,335 - INFO - Text encrypted successfully
+2026-04-08 02:31:02,383 - INFO - Text decrypted successfully
+2026-04-08 02:31:13,879 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/main.py
+2026-04-08 02:31:21,589 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/main.py
+2026-04-08 02:31:22,507 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/main.py
+2026-04-08 02:39:47,188 - INFO - Port scan started for 127.0.0.1 (1-100)
+2026-04-08 02:39:47,190 - INFO - Port scan completed for 127.0.0.1: no open ports found
+2026-04-08 02:39:49,637 - INFO - Port scan started for 127.0.0.1 (1-100)
+2026-04-08 02:39:49,639 - INFO - Port scan completed for 127.0.0.1: no open ports found
+2026-04-08 02:39:51,239 - INFO - Port scan started for 127.0.0.1 (1-100)
+2026-04-08 02:39:51,242 - INFO - Port scan completed for 127.0.0.1: no open ports found
+2026-04-08 02:40:19,812 - INFO - Port scan started for 192.168.1.0 (1-100)
+2026-04-08 02:41:26,101 - INFO - Port scan started for 192.168.1.1 (1-100)
+2026-04-08 02:42:18,635 - INFO - Port scan completed for 192.168.1.1: no open ports found
+2026-04-08 02:47:17,242 - INFO - Port scan started for 10.0.2.15 (1-100)
+2026-04-08 02:47:17,245 - INFO - Port scan completed for 10.0.2.15: no open ports found
+2026-04-08 02:47:37,856 - INFO - Port scan started for 10.0.2.15 (1-100)
+2026-04-08 02:47:37,859 - INFO - Port scan completed for 10.0.2.15: no open ports found
+2026-04-08 02:49:01,915 - INFO - Port scan started for 10.0.2.15 (1-100)
+2026-04-08 02:49:01,917 - INFO - Port scan completed for 10.0.2.15: no open ports found
+2026-04-08 02:49:08,035 - INFO - Port scan started for 10.0.2.15 (1-100)
+2026-04-08 02:49:08,038 - INFO - Port scan completed for 10.0.2.15: no open ports found
+2026-04-08 02:52:20,710 - INFO - Port scan started for 127.0.0.1 (1-100)
+2026-04-08 02:52:20,712 - INFO - Port scan completed for 127.0.0.1: no open ports found
+2026-04-08 02:52:38,584 - INFO - Port scan started for 127.0.0.1 (8000-9000)
+2026-04-08 02:52:38,604 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 02:54:00,538 - INFO - Port scan started for 127.0.0.1 (8000-9000)
+2026-04-08 02:54:00,558 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 02:54:01,462 - INFO - Port scan started for 127.0.0.1 (8000-9000)
+2026-04-08 02:54:01,484 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 02:58:43,890 - INFO - Text encrypted successfully
+2026-04-08 02:58:52,178 - INFO - Text decrypted successfully
+2026-04-08 02:59:32,788 - INFO - Port scan started for 127.0.0.1 (7000-9000)
+2026-04-08 02:59:32,825 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 04:16:47,487 - INFO - Port scan started for 127.0.0.1 (8000-1000)
+2026-04-08 04:16:47,488 - INFO - Port scan failed: invalid port range
+2026-04-08 04:17:04,340 - INFO - Port scan started for 127.0.0.1 (8000-9000)
+2026-04-08 04:17:04,360 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 04:52:28,047 - INFO - Web scan started: https://asdacademy.in
+2026-04-08 04:52:38,074 - INFO - Web scan failed: HTTPSConnectionPool(host='asdacademy.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='asdacademy.in', port=443): Failed to resolve 'asdacademy.in' ([Errno -3] Temporary failure in name resolution)"))
+2026-04-08 04:52:38,079 - INFO - Web scan started: https://asdacademy.in
+2026-04-08 04:52:48,097 - INFO - Web scan failed: HTTPSConnectionPool(host='asdacademy.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='asdacademy.in', port=443): Failed to resolve 'asdacademy.in' ([Errno -3] Temporary failure in name resolution)"))
+2026-04-08 04:52:56,811 - INFO - Web scan started: https://example.com
+2026-04-08 04:53:07,109 - INFO - Web scan failed: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='example.com', port=443): Failed to resolve 'example.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-04-08 04:53:25,916 - INFO - Web scan started: https://asdacademy.in
+2026-04-08 04:53:35,975 - INFO - Web scan failed: HTTPSConnectionPool(host='asdacademy.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='asdacademy.in', port=443): Failed to resolve 'asdacademy.in' ([Errno -3] Temporary failure in name resolution)"))
+2026-04-08 04:53:44,537 - INFO - Web scan started: https://asdacademy.in
+2026-04-08 04:53:55,208 - INFO - Web scan failed: HTTPSConnectionPool(host='asdacademy.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='asdacademy.in', port=443): Failed to resolve 'asdacademy.in' ([Errno -3] Temporary failure in name resolution)"))
+2026-04-08 05:24:03,501 - INFO - Web scan started: https://asdacademy.in
+2026-04-08 05:24:04,649 - INFO - Web scan success: https://asdacademy.in
+2026-04-08 06:03:43,206 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 06:03:43,301 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 06:04:55,231 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 06:04:56,258 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 06:07:43,402 - INFO - API request started: GET https://asdacademy.in/posts/1
+2026-04-08 06:07:44,771 - INFO - API success: GET https://asdacademy.in/posts/1
+2026-04-08 06:07:55,611 - INFO - API request started: POST https://asdacademy.in/posts/1
+2026-04-08 06:07:56,166 - INFO - API success: POST https://asdacademy.in/posts/1
+2026-04-08 06:08:08,808 - INFO - API request started: POST https://asdacademy.in/posts/1
+2026-04-08 06:08:09,470 - INFO - API success: POST https://asdacademy.in/posts/1
+2026-04-08 12:11:46,310 - INFO - Text encrypted successfully
+2026-04-08 12:12:07,424 - INFO - Text decrypted successfully
+2026-04-08 12:12:28,074 - INFO - Text decrypted successfully
+2026-04-08 12:13:10,111 - INFO - Port scan started for 127.0.0.1 (1-100)
+2026-04-08 12:13:10,115 - INFO - Port scan completed for 127.0.0.1: no open ports found
+2026-04-08 12:17:06,812 - INFO - Port scan started for 127.0.0.1 (8000-9000)
+2026-04-08 12:17:06,830 - INFO - Port scan completed for 127.0.0.1: open ports [8080]
+2026-04-08 12:18:20,228 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/main.py
+2026-04-08 12:18:32,171 - INFO - Web scan started: https://example.com
+2026-04-08 12:18:38,234 - INFO - Web scan failed: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1033)')))
+2026-04-08 12:19:25,249 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 12:19:30,808 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 12:19:47,667 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 12:19:53,916 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:32,735 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:43,242 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:43,245 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:43,597 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:43,597 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:43,956 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:47,127 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:09:52,558 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:10:34,147 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:10:39,888 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:15:17,599 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:15:17,955 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:15:25,403 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:15:25,773 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-08 15:15:34,900 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-08 15:15:41,073 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 06:40:15,594 - INFO - Text encrypted successfully
+2026-04-09 06:40:28,151 - INFO - Text decrypted successfully
+2026-04-09 07:41:55,348 - INFO - Text encrypted successfully
+2026-04-09 07:42:03,046 - INFO - Text decrypted successfully
+2026-04-09 07:42:21,618 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/run.sh
+2026-04-09 07:42:27,884 - INFO - Web scan started: https://example.com
+2026-04-09 07:42:27,988 - INFO - Web scan success: https://example.com
+2026-04-09 07:42:38,565 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 07:42:38,642 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 07:42:49,626 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 07:42:49,948 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 08:32:50,296 - INFO - Web scan started: https://example.com
+2026-04-09 08:32:50,409 - INFO - Web scan success: https://example.com
+2026-04-09 14:05:07,785 - INFO - Text encrypted successfully
+2026-04-09 14:05:14,186 - INFO - Text encrypted successfully
+2026-04-09 14:05:23,236 - INFO - Text encrypted successfully
+2026-04-09 14:05:30,695 - INFO - Text encrypted successfully
+2026-04-09 14:05:37,837 - INFO - Text decrypted successfully
+2026-04-09 14:05:46,103 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/api_gui.py
+2026-04-09 14:06:13,486 - INFO - Web scan started: https://example.com
+2026-04-09 14:06:18,638 - INFO - Web scan success: https://example.com
+2026-04-09 14:06:18,639 - INFO - Web scan started: https://example.com
+2026-04-09 14:06:23,756 - INFO - Web scan success: https://example.com
+2026-04-09 14:06:35,866 - INFO - Web scan started: https://example.com
+2026-04-09 14:06:41,040 - INFO - Web scan success: https://example.com
+2026-04-09 14:06:49,461 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 14:06:55,127 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 14:07:15,651 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 14:07:21,219 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 14:07:21,220 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 14:07:28,946 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 14:53:19,071 - INFO - Web scan started: https://example.com
+2026-04-09 14:53:19,260 - INFO - Web scan success: https://example.com
+2026-04-09 15:23:52,333 - INFO - Web scan started: https://example.com
+2026-04-09 15:23:53,515 - INFO - Web scan success: https://example.com
+2026-04-09 15:24:13,355 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 15:24:13,888 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-09 15:24:22,985 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-09 15:24:23,658 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-10 05:11:51,953 - INFO - Text encrypted successfully
+2026-04-10 05:11:59,099 - INFO - Text decrypted successfully
+2026-04-10 05:13:52,828 - INFO - Text encrypted successfully
+2026-04-10 05:14:00,132 - INFO - Text decrypted successfully
+2026-04-10 05:14:01,221 - INFO - Text encrypted successfully
+2026-04-10 05:14:12,708 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/api_tester.py
+2026-04-10 05:15:04,968 - INFO - Web scan started: https://example.com
+2026-04-10 05:15:05,228 - INFO - Web scan success: https://example.com
+2026-04-10 05:15:25,336 - INFO - Web scan failed: invalid URL
+2026-04-10 05:15:41,351 - INFO - Web scan started: https://sthub.co.in
+2026-04-10 05:15:41,690 - INFO - Web scan success: https://sthub.co.in
+2026-04-10 05:59:25,583 - INFO - Web scan started: https://sthub.co.in
+2026-04-10 05:59:26,368 - INFO - Web scan success: https://sthub.co.in
+2026-04-10 05:59:39,591 - INFO - Text encrypted successfully
+2026-04-10 05:59:49,284 - INFO - Text decrypted successfully
+2026-04-10 05:59:54,666 - INFO - Text encrypted successfully
+2026-04-10 06:06:55,924 - INFO - Web scan started: https://example.com
+2026-04-10 06:06:56,073 - INFO - Web scan success: https://example.com
+2026-04-10 06:11:45,672 - INFO - Text encrypted successfully
+2026-04-10 06:11:56,449 - INFO - Text decrypted successfully
+2026-04-10 06:12:26,811 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/run.sh
+2026-04-10 06:13:11,871 - INFO - Web scan started: https://sthub.co.in
+2026-04-10 06:13:17,202 - INFO - Web scan success: https://sthub.co.in
+2026-04-10 06:13:17,332 - INFO - Web scan started: https://sthub.co.in
+2026-04-10 06:13:18,207 - INFO - Web scan success: https://sthub.co.in
+2026-04-10 06:13:34,266 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 06:13:34,431 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 06:13:41,877 - INFO - API request started: POST https://jsonplaceholder.typicode.com/posts
+2026-04-10 06:13:42,882 - INFO - API success: POST https://jsonplaceholder.typicode.com/posts
+2026-04-10 06:22:46,515 - INFO - Web scan started: https://example.com
+2026-04-10 06:22:46,650 - INFO - Web scan success: https://example.com
+2026-04-10 06:24:52,955 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 06:24:53,082 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:09:26,173 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:09:31,609 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:09:37,188 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:09:42,741 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:10:14,521 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:10:19,876 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:16:51,600 - INFO - Text encrypted successfully
+2026-04-10 09:17:00,802 - INFO - Text decrypted successfully
+2026-04-10 09:23:31,774 - INFO - Web scan started: https://example.com
+2026-04-10 09:23:36,963 - INFO - Web scan success: https://example.com
+2026-04-10 09:24:40,664 - INFO - API request started: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-10 09:24:45,982 - INFO - API success: GET https://jsonplaceholder.typicode.com/posts/1
+2026-04-11 01:46:25,548 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/api_gui.py
+2026-04-11 01:46:51,333 - INFO - Web scan started: https://example.com
+2026-04-11 01:46:51,477 - INFO - Web scan success: https://example.com
+2026-04-11 01:53:24,995 - INFO - Text encrypted successfully
+2026-04-11 01:53:33,068 - INFO - Text decrypted successfully
+2026-04-11 01:53:57,034 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/run.sh
+2026-04-11 13:12:52,295 - INFO - Text encrypted successfully
+2026-04-11 13:13:08,838 - INFO - Text decrypted successfully
+2026-04-11 13:13:49,288 - INFO - Integrity check performed on /home/kali/Downloads/Advanced-Cyber-Security-Toolkit/api_gui.py
+2026-04-11 13:14:59,656 - INFO - Web scan started: https://example.com
+2026-04-11 13:15:01,293 - INFO - Web scan success: https://example.com
+2026-04-12 02:36:10,711 - INFO - Text encrypted successfully
+2026-04-12 02:36:11,875 - INFO - Decryption failed: invalid input
+2026-04-12 02:36:13,481 - INFO - Text encrypted successfully
+2026-04-12 02:36:20,523 - INFO - Text decrypted successfully

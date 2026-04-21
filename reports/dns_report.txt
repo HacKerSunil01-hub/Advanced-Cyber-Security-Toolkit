@@ -1,0 +1,33 @@
+=== Cyber Security Toolkit Report ===
+Generated on: 2026-04-11 13:16:39
+
+🌐 IP Address: 145.79.209.146
+⚠️ Reverse DNS not found
+
+📧 MX Records:
+Server:		10.17.181.167
+Address:	10.17.181.167#53
+
+Non-authoritative answer:
+*** Can't find sthub.co.in: No answer
+
+Authoritative answers can be found from:
+sthub.co.in
+	origin = ns1.dns-parking.com
+	mail addr = dns.hostinger.com
+	serial = 2026040901
+	refresh = 10000
+	retry = 2400
+	expire = 604800
+	minimum = 600
+
+
+🧭 NS Records:
+Server:		10.17.181.167
+Address:	10.17.181.167#53
+
+Non-authoritative answer:
+sthub.co.in	nameserver = ns1.dns-parking.com.
+sthub.co.in	nameserver = ns2.dns-parking.com.
+
+Authoritative answers can be found from:

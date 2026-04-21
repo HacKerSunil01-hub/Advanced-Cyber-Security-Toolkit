@@ -1,0 +1,11 @@
+=== Cyber Security Toolkit Report ===
+Generated on: 2026-04-11 03:23:48
+
+Status Code: 200
+
+✅ Content-Security-Policy: upgrade-insecure-requests
+❌ Missing: Strict-Transport-Security
+❌ Missing: X-Frame-Options
+❌ Missing: X-Content-Type-Options
+❌ Missing: Referrer-Policy
+❌ Missing: Permissions-Policy
