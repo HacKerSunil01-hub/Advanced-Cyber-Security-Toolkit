@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+reports/screenshots/
+tools/crypto/secret.key
+venv/
+.env
